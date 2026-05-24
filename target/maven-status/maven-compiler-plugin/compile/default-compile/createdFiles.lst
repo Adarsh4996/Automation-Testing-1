@@ -1,0 +1,8 @@
+ecommerceproject\pageobjects\CardPage.class
+ecommerceproject\pageobjects\checkoutPage.class
+ecommerceproject\pageobjects\Loginpage.class
+ecommerceproject\AbstractComponents\AbstractComponents.class
+ecommerceproject\pageobjects\OrderPage.class
+ecommerceproject\pageobjects\ConfirmationPage.class
+ecommerceproject\pageobjects\ProductCatalogue.class
+Recsources\ExtentReporterNG.class
